@@ -3,30 +3,30 @@
     "title": "Standard Cottage",
     "price": "₹2,499 / Night",
     "description": "Double bed with basic amenities",
-    "image": "../Images/Cottageimg1.png"
+    "image": "/Images/Cottageimg1.png"
   },
   {
     "title": "Deluxe Lake View",
     "price": "₹3,999 / Night",
     "description": "Private balcony with scenic view",
-    "image": "../Images/Cottageimg2.png"
+    "image": "/Images/Cottageimg2.png"
   },
   {
     "title": "Hilltop Cottage",
     "price": "₹5,499 / Night",
     "description": "Premium cottage with panoramic valley view",
-    "image": "../Images/Cottageimg3.png"
+    "image": "/Images/Cottageimg3.png"
   },
   {
     "title": "Family Group Stay Package",
     "price": "₹7,999 / Night (4-6 people)",
     "description": "Multiple bedrooms",
-    "image": "../Images/Cottageimg4.png"
+    "image": "/Images/Cottageimg4.png"
   },
   {
     "title": "HoneyMoon Special Package",
     "price": "₹6,999 / Night",
     "description": "Candlelight dinner arrangements",
-    "image": "../Images/Cottageimg5.png"
+    "image": "/Images/Cottageimg5.png"
   }
 ]
