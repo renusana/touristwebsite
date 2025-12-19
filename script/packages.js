@@ -94,7 +94,7 @@ fetch('../script/packages.json')
       col.className = 'col-10 col-sm-6 col-md-4';
       col.innerHTML = `
         <div class="card shadow rounded-4">
-          <img src="../${pkg.image}" class="card-img-top">
+          <img src="${pkg.image}" class="card-img-top">
           <div class="card-body d-flex flex-column">
             <h4 class="fw-bold">${pkg.title}</h4>
             <span class="badge bg-success-subtle text-dark w-50">${pkg.price}</span>
