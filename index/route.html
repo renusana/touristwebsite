@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Tourist Website Transport (Route) Page</title>
+    <link rel="stylesheet" href="../style/route.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg bg-white py-1 shadow-sm">
+        <div class="container-fluid">
+
+            <!-- Logo + Delivery Partner text -->
+            <a class="navbar-brand d-flex align-items-center" href="#">
+                <img src="../Images/Navbrand logo.png" alt="Logo" width="100" class="ms-5 rounded-circle">
+            </a>
+
+            <!-- Toggle button for mobile -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+
+                <!-- Center menu -->
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-4">
+
+                    <li class="nav-item">
+                        <a class="nav-link fw-semibold" href="home.html">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link fw-semibold" href="packages.html">Packages</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link fw-semibold" href="accomodation.html">Accomodation</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active fw-bold bg-success text-white px-3 rounded-5"
+                            href="transport.html">Transport</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link fw-semibold" href="contactus.html">Contact us</a>
+                    </li>
+
+                </ul>
+
+                <!-- Search bar -->
+                <div class="input-group d-flex me-5 text-white" style="width: 300px;">
+                    <input type="text" id="homeSearchInput" class="form-control text-white bg-success search-input"
+                        placeholder="Search Cottages">
+
+                    <span class="input-group-text text-white bg-success" id="homeSearchBtn">
+                        <i class="bi bi-search"></i>
+                    </span>
+                </div>
+
+                <!-- Icons -->
+                <div class="d-flex align-items-center gap-3 me-4">
+                    <div class="position-relative">
+                        <i id="notifyBell"
+                            class="bi bi-bell fs-5 text-white bg-success rounded-circle px-2 py-1 bell-pulse"
+                            data-bs-toggle="popover" data-bs-placement="bottom" data-bs-html="true" data-bs-content="
+       <div class='popover-success'>
+         <button class='btn-close btn-close-white float-end'
+                 onclick='hidePopover()'></button>
+         <p class='mb-0 mt-2'>
+           Thanks for booking! An agent is now reviewing your request
+           and will call you soon.
+         </p>
+       </div>
+       ">
+                        </i>
+
+                        <!-- Badge -->
+                        <span class="position-absolute top-0 start-100 translate-middle
+               badge rounded-circle bg-success-subtle text-dark" style="font-size:10px; padding:4px 6px;">
+                            1
+                        </span>
+                    </div>
+
+                    <!-- Headset -->
+                    <a href="#" class="text-decoration-none">
+                        <i class="bi bi-headset fs-5 text-white bg-success rounded-circle px-2 py-1"></i>
+                    </a>
+                </div>
+
+                <div class="d-flex align-items-center flex-column me-5 dropdown">
+
+                    <!-- Profile trigger -->
+                    <a class="text-decoration-none text-reset d-flex flex-column align-items-center dropdown-toggle"
+                        href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+
+                        <img src="../Images/Navbar profile img.png" width="42" class="rounded-circle me-2"
+                            alt="Profile">
+
+                        <div class="text-center mt-1">
+                            <div class="fw-bold">Mike.R🟢</div>
+                            <div class="small text-muted">mike@gmail.com</div>
+                        </div>
+                    </a>
+
+                    <!-- Dropdown Menu -->
+                    <ul class="dropdown-menu shadow border-0 mt-2">
+                        <li>
+                            <a class="dropdown-item" href="#">
+                                <i class="bi bi-person me-2"></i> My Profile
+                            </a>
+                        </li>
+
+                        <li>
+                            <a class="dropdown-item" href="personalinformation.html">
+                                <i class="bi bi-gear me-2"></i> Account Settings
+                            </a>
+                        </li>
+
+                        <li>
+                            <a class="dropdown-item" href="bookingdetails.html">
+                                <i class="bi bi-book"></i>Booking Details
+                            </a>
+                        </li>
+
+                        <li>
+                            <a class="dropdown-item" href="#" data-bs-toggle="modal"
+                                data-bs-target="#notificationModal">
+                                <i class="bi bi-bell me-2"></i> Notifications
+                            </a>
+                        </li>
+
+                        <li>
+                            <a class="dropdown-item" href="contactus.html">
+                                <i class="bi bi-question-circle me-2"></i> Help
+                            </a>
+                        </li>
+                        <li>
+                            <hr class="dropdown-divider">
+                        </li>
+                        <!-- Logout Button -->
+                        <li>
+                            <a class="dropdown-item text-white bg-success text-center fw-semibold" href="register.html">
+                                <i class="bi bi-box-arrow-right me-2"></i> Logout
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <!-- Notification Modal -->
+    <div class="modal fade scale-modal" id="notificationModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content rounded-4 shadow">
+
+                <div class="modal-header border-0">
+                    <h5 class="modal-title fw-bold">
+                        <i class="bi bi-bell-fill text-success me-2"></i>
+                        Notification
+                    </h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+
+                <div class="modal-body text-center px-4 py-4">
+                    <p class="fs-5 fw-semibold mb-2">
+                        Thanks for booking! 🎉
+                    </p>
+                    <p class="text-muted">
+                        An agent is now reviewing your request<br>
+                        and will call you soon.
+                    </p>
+                </div>
+
+                <div class="modal-footer border-0 justify-content-center">
+                    <button class="btn btn-success px-4 rounded-pill" data-bs-dismiss="modal">
+                        OK
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container my-5">
+        <!-- STEPPER -->
+        <div class="stepper d-flex justify-content-between mb-5">
+            <div class="step active">
+                <div class="step-circle">✔</div>
+                <p class="mt-2 fs-5">Transport Type</p>
+                <div class="step-line"></div>
+            </div>
+
+            <div class="step">
+                <div class="step-circle">2</div>
+                <p class="mt-2 fs-5">Route</p>
+                <div class="step-line"></div>
+            </div>
+
+            <div class="step">
+                <div class="step-circle">3</div>
+                <p class="mt-2 fs-5">Date & Time</p>
+                <div class="step-line"></div>
+            </div>
+
+            <div class="step">
+                <div class="step-circle">4</div>
+                <p class="mt-2 fs-5">Passenger Info</p>
+                <div class="step-line"></div>
+            </div>
+
+            <div class="step">
+                <div class="step-circle">5</div>
+                <p class="mt-2 fs-5">Confirmation</p>
+            </div>
+        </div>
+
+        <!-- TITLE -->
+        <h2 class="text-center fw-bold mb-4">Select Your Route</h2>
+        <form id="routeForm">
+
+            <div class="mb-3">
+                <label class="form-label fs-4">
+                    <i class="bi bi-geo-alt"></i> From
+                </label>
+                <input type="text" class="form-control p-3" id="fromPlace" placeholder="Enter Your Place">
+            </div>
+
+            <div class="mb-4">
+                <label class="form-label fs-4">
+                    <i class="bi bi-geo-alt"></i> To
+                </label>
+                <input type="text" class="form-control p-3" id="toPlace" placeholder="Enter Your Place">
+            </div>
+
+            <!-- BUTTONS -->
+            <div class="d-flex justify-content-between">
+                <a href="transport.html" class="btn btn-outline-dark px-5 py-3 fs-5 rounded-3 fw-semibold">
+                    Back
+                </a>
+
+                <button type="submit" class="btn btn-success fw-semibold px-5 py-3">
+                    Continue
+                </button>
+            </div>
+        </form>
+    </div>
+
+    <footer class="bg-success-subtle pt-5 pb-3">
+        <div class="container">
+            <div class="row gy-3">
+
+                <!-- LOGO -->
+                <div class="col-12 col-md-2 text-center text-md-start">
+                    <img src="../Images/Navbrand logo.png" alt="Kodaikanal" width="100" class="rounded-circle shadow">
+                </div>
+
+                <!-- ABOUT US -->
+                <div class="col-6 col-md-2">
+                    <h5 class="fw-bold mb-3">About Us</h5>
+                    <ul class="list-unstyled">
+                        <li>Who We Are</li>
+                        <li>Our Mission</li>
+                        <li>How It Works</li>
+                        <li>Success</li>
+                        <li>Vacations</li>
+                    </ul>
+                </div>
+
+                <!-- QUICK LINKS -->
+                <div class="col-6 col-md-2">
+                    <h5 class="fw-bold mb-3">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li>Browse</li>
+                        <li>Packages</li>
+                        <li>Transport</li>
+                        <li>Accommodation</li>
+                        <li>Help</li>
+                    </ul>
+                </div>
+
+                <!-- EXPLORE -->
+                <div class="col-6 col-md-2">
+                    <h5 class="fw-bold mb-3">Explore</h5>
+                    <ul class="list-unstyled">
+                        <li>Kodaikanal</li>
+                        <li>Caves</li>
+                        <li>Boatings</li>
+                        <li>Family</li>
+                        <li>Cottages</li>
+                    </ul>
+                </div>
+
+                <!-- CONTACT -->
+                <div class="col-6 col-md-4">
+                    <h5 class="fw-bold mb-3">Contact & Social</h5>
+                    <p class="mb-1">123 Saik Street, Kodaikanal, TN</p>
+                    <p class="mb-1">+91-7867980-688</p>
+                    <p class="mb-0">Kodai@Kodaicottages.com</p>
+                </div>
+
+            </div>
+
+            <!-- BOTTOM -->
+            <div class="border-top mt-2 pt-3">
+                <div class="row align-items-center text-center text-md-start">
+
+                    <!-- COPYRIGHT -->
+                    <div class="col-12 col-md-6 mb-2 mb-md-0">
+                        <p class="mb-1 small">
+                            © 2025 Kodaikanal Vacation. All rights reserved.
+                        </p>
+
+                        <p class="small mb-0">
+                            <a href="#" class="text-decoration-none text-dark fw-semibold">Terms & Conditions</a> |
+                            <a href="#" class="text-decoration-none text-dark fw-semibold">Privacy Policy</a>
+                        </p>
+                    </div>
+
+                    <!-- SOCIAL ICONS (RIGHT END) -->
+                    <div class="col-12 col-md-6 d-flex justify-content-center justify-content-md-end">
+
+                        <div class="d-flex flex-column align-items-start">
+                            <h5 class="mb-2 text-start">Follow us:</h5>
+
+                            <div class="d-flex gap-3">
+                                <img src="../Images/whatsappimg.png" class="rounded-circle" width="40" alt="WhatsApp">
+                                <img src="../Images/fbimg.png" class="rounded-circle" width="40" alt="Facebook">
+                                <img src="../Images/instaimg.png" class="rounded-circle" width="40" alt="Instagram">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <script src="../script/route.js"></script>
+</body>
+
+</html>

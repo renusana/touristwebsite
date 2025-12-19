@@ -1,0 +1,152 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    font-family: "Open Sans", sans-serif;
+}
+
+.search-input::placeholder {
+    color: white !important;
+    opacity: 1;
+    /* required for some browsers */
+}
+
+.dropdown-menu .dropdown-item:hover {
+    background-color: #198754 !important;
+    /* Bootstrap success */
+    color: white !important;
+}
+
+/* Bell pulse animation */
+.bell-pulse {
+    animation: bellFade 1.8s ease-in-out infinite;
+}
+
+/* Popover custom style */
+.popover-success {
+    background-color: #198754;
+    color: #fff;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+/* Remove default popover arrow background */
+.popover .popover-arrow::before {
+    background-color: #198754;
+}
+
+/* Fade animation */
+@keyframes bellFade {
+    0% {
+        box-shadow: 0 0 0 0 rgba(25, 135, 84, 0.7);
+    }
+
+    50% {
+        box-shadow: 0 0 0 10px rgba(25, 135, 84, 0);
+    }
+
+    100% {
+        box-shadow: 0 0 0 0 rgba(25, 135, 84, 0);
+    }
+}
+
+/* Shared animation */
+@keyframes scalePulse {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.08);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+/* Apply animation */
+.action-icon,
+.action-btn {
+    animation: scalePulse 1.6s ease-in-out infinite;
+    will-change: transform;
+}
+
+/* Optional: slight delay so it feels natural */
+.action-btn {
+    animation-delay: 0.15s;
+}
+
+.rating-bar {
+    height: 16px;
+    background-color: #28a745;
+    border-radius: 4px;
+}
+
+.rating-bg {
+    height: 16px;
+    background-color: #f1f1f1;
+    border-radius: 4px;
+}
+
+.divider-line {
+    height: 170px;
+    width: 2px;
+    background-color: black;
+    margin: 0 20px;
+}
+
+.scroll-area {
+    overflow-x: auto;
+    cursor: grab;
+    user-select: none;
+    scrollbar-width: none;
+    /* Firefox */
+}
+
+.scroll-area::-webkit-scrollbar {
+    display: none;
+    /* Chrome / Edge / Safari */
+}
+
+.scroll-area:active {
+    cursor: grabbing;
+}
+
+.scroll-container {
+    overflow-x: auto;
+    overflow-y: hidden;
+    cursor: grab;
+    scroll-behavior: smooth;
+}
+
+.card-img-top {
+    height: 210px;
+    /* same height for all images */
+    object-fit: cover;
+    /* crop image nicely */
+    width: 60%;
+}
+
+/* Hide scrollbar – Chrome, Safari */
+.scroll-container::-webkit-scrollbar {
+    display: none;
+}
+
+/* Hide scrollbar – Firefox */
+.scroll-container {
+    scrollbar-width: none;
+}
+
+.scroll-container:active {
+    cursor: grabbing;
+}
+
+footer ul li {
+    margin-bottom: 6px;
+}
+
+@media (max-width: 576px) {
+    footer {
+        text-align: center;
+    }
+}

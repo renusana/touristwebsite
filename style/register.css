@@ -1,0 +1,225 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    font-family: "Open Sans", sans-serif;
+}
+
+.search-input::placeholder {
+    color: white !important;
+    opacity: 1;
+    /* required for some browsers */
+}
+
+.dropdown-menu .dropdown-item:hover {
+    background-color: #198754 !important;
+    /* Bootstrap success */
+    color: white !important;
+}
+
+.choose-card {
+    background: #1fa545 !important;
+    border-radius: 20px;
+    min-height: 250px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Dark overlay */
+.about-section .overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(53, 53, 53, 0.30);
+}
+
+/* Title divider lines */
+.about-title {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.about-title span {
+    height: 2px;
+    width: 25%;
+    background: #fff;
+    opacity: 0.6;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .about-title span {
+        width: 15%;
+    }
+
+    .about-section {
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .about-title span {
+        width: 10%;
+    }
+}
+
+.scroll-area {
+    overflow-x: auto;
+    cursor: grab;
+    user-select: none;
+    scrollbar-width: none;
+    /* Firefox */
+}
+
+.scroll-area::-webkit-scrollbar {
+    display: none;
+    /* Chrome / Edge / Safari */
+}
+
+.scroll-area:active {
+    cursor: grabbing;
+}
+
+.scroll-container {
+    overflow-x: auto;
+    overflow-y: hidden;
+    cursor: grab;
+    scroll-behavior: smooth;
+}
+
+.card-img-top {
+    height: 210px;
+    /* same height for all images */
+    object-fit: cover;
+    /* crop image nicely */
+    width: 60%;
+}
+
+/* Hide scrollbar – Chrome, Safari */
+.scroll-container::-webkit-scrollbar {
+    display: none;
+}
+
+/* Hide scrollbar – Firefox */
+.scroll-container {
+    scrollbar-width: none;
+}
+
+.scroll-container:active {
+    cursor: grabbing;
+}
+
+/* Testimonial Card */
+
+.testimonial-card {
+    width: 380px;
+    height: 360px;
+    flex-shrink: 0;
+}
+
+.animate-left {
+    animation: scrollLeft 20s linear infinite;
+}
+
+.animate-right {
+    animation: scrollRight 20s linear infinite;
+}
+
+@keyframes scrollLeft {
+    0% {
+        transform: translateX(0);
+    }
+
+    100% {
+        transform: translateX(-50%);
+    }
+}
+
+@keyframes scrollRight {
+    0% {
+        transform: translateX(-50%);
+    }
+
+    100% {
+        transform: translateX(0);
+    }
+}
+
+@media (max-width: 1024px) {
+    .testimonial-card {
+        width: 340px;
+        height: 340px;
+        padding: 2.5rem !important;
+    }
+
+    .testimonial-card h4 {
+        font-size: 1.2rem;
+    }
+
+    .testimonial-card p {
+        font-size: 1rem;
+    }
+}
+@media (max-width: 768px) {
+    .testimonial-card {
+        width: 300px;
+        height: 320px;
+        padding: 2rem !important;
+    }
+
+    .testimonial-card img {
+        width: 70px;
+        height: 70px;
+    }
+
+    .testimonial-card h4 {
+        font-size: 1.1rem;
+    }
+
+    .testimonial-card p {
+        font-size: 0.95rem;
+    }
+
+    .testimonial-card small {
+        font-size: 0.85rem;
+    }
+}
+@media (max-width: 480px) {
+    .testimonial-card {
+        width: 260px;
+        height: 300px;
+        padding: 1.5rem !important;
+    }
+
+    .testimonial-card img {
+        width: 60px;
+        height: 60px;
+    }
+
+    .testimonial-card h4 {
+        font-size: 1rem;
+    }
+
+    .testimonial-card p {
+        font-size: 0.9rem;
+    }
+
+    .testimonial-card small {
+        font-size: 0.8rem;
+        line-height: 1.4;
+    }
+}
+footer ul li {
+    margin-bottom: 6px;
+}
+
+@media (max-width: 576px) {
+    footer {
+        text-align: center;
+    }
+}

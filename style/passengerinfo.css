@@ -1,0 +1,214 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    font-family: "Open Sans", sans-serif;
+}
+
+.search-input::placeholder {
+    color: white !important;
+    opacity: 1;
+    /* required for some browsers */
+}
+
+.dropdown-menu .dropdown-item:hover {
+    background-color: #198754 !important;
+    /* Bootstrap success */
+    color: white !important;
+}
+
+.stepper {
+    background: #1ea43a;
+    border-radius: 12px;
+    padding: 20px;
+    color: #fff;
+}
+
+.step {
+    text-align: center;
+    position: relative;
+    flex: 1;
+}
+
+.step-circle {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: #d7f5d9;
+    color: #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    margin: auto;
+    font-size: 18px;
+}
+
+.step.active .step-circle {
+    background: #fff;
+    color: #1ea43a;
+}
+
+.step-line {
+    position: absolute;
+    top: 24px;
+    right: -50%;
+    width: 100%;
+    height: 6px;
+    background: rgba(255, 255, 255, .5);
+    border-radius: 5px;
+    z-index: 0;
+}
+
+.step:last-child .step-line {
+    display: none;
+}
+
+footer ul li {
+    margin-bottom: 6px;
+}
+
+@media screen and (max-width: 320px) {
+    .stepper {
+        overflow-x: auto;
+        padding: 12px;
+        gap: 16px;
+    }
+
+    .step {
+        min-width: 110px;
+        flex: none;
+    }
+
+    .step-circle {
+        width: 34px;
+        height: 34px;
+        font-size: 13px;
+    }
+
+    .step p {
+        font-size: 13px;
+    }
+
+    .step-line {
+        top: 17px;
+        height: 4px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    .form-label {
+        font-size: 15px !important;
+    }
+
+    .form-control-lg {
+        font-size: 15px;
+        padding: 10px;
+    }
+
+    .d-flex.justify-content-between {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .btn {
+        width: 100%;
+        font-size: 15px;
+        padding: 10px;
+    }
+}
+@media screen and (width: 768px) {
+    .stepper {
+        padding: 18px;
+    }
+
+    .step-circle {
+        width: 42px;
+        height: 42px;
+        font-size: 16px;
+    }
+
+    .step p {
+        font-size: 16px;
+    }
+
+    h2 {
+        font-size: 26px;
+    }
+
+    .form-label {
+        font-size: 18px !important;
+    }
+
+    .form-control-lg {
+        font-size: 16px;
+    }
+
+    .btn {
+        font-size: 16px;
+        padding: 12px 20px;
+    }
+}
+@media screen and (width: 1024px) {
+    .step-circle {
+        width: 46px;
+        height: 46px;
+        font-size: 17px;
+    }
+
+    .step p {
+        font-size: 17px;
+    }
+
+    h2 {
+        font-size: 28px;
+    }
+
+    .form-label {
+        font-size: 19px !important;
+    }
+
+    .form-control-lg {
+        font-size: 17px;
+    }
+}
+
+/* Bell pulse animation */
+.bell-pulse {
+  animation: bellFade 1.8s ease-in-out infinite;
+}
+
+/* Popover custom style */
+.popover-success {
+  background-color: #198754;
+  color: #fff;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+/* Remove default popover arrow background */
+.popover .popover-arrow::before {
+  background-color: #198754;
+}
+
+/* Fade animation */
+@keyframes bellFade {
+  0% {
+    box-shadow: 0 0 0 0 rgba(25, 135, 84, 0.7);
+  }
+  50% {
+    box-shadow: 0 0 0 10px rgba(25, 135, 84, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(25, 135, 84, 0);
+  }
+}
+
+@media (max-width: 576px) {
+    footer {
+        text-align: center;
+    }
+}

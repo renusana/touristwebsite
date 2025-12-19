@@ -1,0 +1,781 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Tourist Website Register Page</title>
+    <link rel="stylesheet" href="../style/register.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg bg-white py-1 shadow-sm">
+        <div class="container-fluid">
+
+            <!-- Logo + Delivery Partner text -->
+            <a class="navbar-brand d-flex align-items-center" href="#">
+                <img src="../Images/Navbrand logo.png" alt="Logo" width="100" class="ms-5 rounded-circle">
+            </a>
+
+            <!-- Toggle button for mobile -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+
+                <!-- Center menu -->
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-4">
+
+                    <li class="nav-item">
+                        <a class="nav-link fw-semibold" href="home.html">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link fw-semibold" href="packages.html">Packages</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link fw-semibold" href="accomodation.html">Accomodation</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link fw-semibold" href="transport.html">Transport</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link fw-semibold" href="contactus.html">Contact us</a>
+                    </li>
+
+                </ul>
+
+                <!-- Search bar -->
+                <div class="input-group d-flex me-5 text-white" style="width: 300px;">
+                    <input type="text" id="homeSearchInput" class="form-control text-white bg-success search-input"
+                        placeholder="Search Cottages">
+
+                    <span class="input-group-text text-white bg-success" id="homeSearchBtn">
+                        <i class="bi bi-search"></i>
+                    </span>
+                </div>
+                <!-- RIGHT END Register Button -->
+                <button class="btn btn-success text-white px-4 fw-semibold" data-bs-toggle="modal"
+                    data-bs-target="#registerModal">
+                    Register Free
+                </button>
+                <!-- Register Modal -->
+                <div class="modal fade" id="registerModal" tabindex="-1" aria-hidden="true">
+                    <div class="modal-dialog modal-xl modal-dialog-centered">
+                        <div class="modal-content rounded-4 overflow-hidden">
+
+                            <!-- Modal Body -->
+                            <div class="modal-body p-0">
+                                <div class="row g-0">
+
+                                    <!-- LEFT SIDE : REGISTER FORM -->
+                                    <div class="col-md-5 p-4">
+                                        <!-- Logo -->
+                                        <div class="mb-3">
+                                            <img src="../Images/Navbrand logo.png" width="60" alt="Logo">
+                                        </div>
+
+                                        <h3 class="fw-bold mb-1">Register</h3>
+                                        <p class="text-muted mb-4">Sign Up <br> to access Cottages</p>
+
+                                        <form id="registerForm">
+                                            <div class="mb-3">
+                                                <input type="text" id="fullName" class="form-control p-3"
+                                                    placeholder="Enter Your Full Name">
+                                            </div>
+
+                                            <div class="mb-3">
+                                                <input type="text" id="emailMobile" class="form-control p-3"
+                                                    placeholder="Email address or Mobile Number">
+                                            </div>
+
+                                            <div class="mb-3">
+                                                <input type="password" id="password" class="form-control p-3"
+                                                    placeholder="Enter Your Password">
+                                            </div>
+
+                                            <button type="submit" class="btn btn-success w-100 py-2 fw-semibold">
+                                                SIGN UP
+                                            </button>
+                                        </form>
+
+                                        <p class="text-center mt-3 small">
+                                            Already have an account?
+                                            <a href="#" class="text-success text-decoration-none"
+                                                data-bs-dismiss="modal" data-bs-toggle="modal"
+                                                data-bs-target="#loginModal">
+                                                Log in
+                                            </a>
+                                        </p>
+                                    </div>
+
+                                    <!-- RIGHT SIDE : IMAGE WITH TEXT -->
+                                    <div class="col-md-7 position-relative d-none d-md-block">
+                                        <img src="../Images/Cottageimg4.png"
+                                            class="img-fluid h-100 w-100 object-fit-cover" alt="Kodaikanal Cottage">
+
+                                        <!-- Overlay Text -->
+                                        <div id="signupOverlay"
+                                            class="position-absolute top-50 start-50 translate-middle text-white text-center opacity-100">
+                                            <h2 id="signupOverlayText" class="fw-bold">
+                                                Book Your Stay <br> in Kodaikanal
+                                            </h2>
+                                        </div>
+                                    </div>
+
+                                </div>
+                            </div>
+                            <!-- Close Button -->
+                            <button type="button" class="btn-close position-absolute top-0 end-0 m-3"
+                                data-bs-dismiss="modal"></button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Login Modal -->
+                <div class="modal fade" id="loginModal" tabindex="-1" aria-hidden="true">
+                    <div class="modal-dialog modal-xl modal-dialog-centered">
+                        <div class="modal-content rounded-4 overflow-hidden">
+
+                            <div class="modal-body p-0">
+                                <div class="row g-0">
+
+                                    <!-- LEFT : LOGIN FORM -->
+                                    <div class="col-md-5 p-4">
+
+                                        <!-- Logo -->
+                                        <div class="mb-3">
+                                            <img src="../Images/Navbrand logo.png" width="60" alt="Logo">
+                                        </div>
+
+                                        <h3 class="fw-bold mb-1">Login</h3>
+                                        <p class="text-muted mb-4">to access Cottages</p>
+
+                                        <form id="loginForm">
+                                            <div class="mb-3">
+                                                <input type="text" id="loginEmail" class="form-control p-3"
+                                                    placeholder="Email address or Mobile Number">
+                                            </div>
+
+                                            <div class="mb-3">
+                                                <input type="password" id="loginPassword" class="form-control p-3"
+                                                    placeholder="Enter Your Password">
+                                            </div>
+
+                                            <div class="d-flex justify-content-end mb-3">
+                                                <a href="#" class="small text-muted text-decoration-none">
+                                                    Forget your password?
+                                                </a>
+                                            </div>
+
+                                            <button type="submit" class="btn btn-success w-100 py-2 fw-semibold">
+                                                LOGIN
+                                            </button>
+                                        </form>
+                                        <!-- Social Login -->
+                                        <p class="text-center mt-4 small">Sign in using</p>
+
+                                        <div class="d-flex justify-content-center gap-3">
+                                            <button class="btn btn-success rounded-circle">
+                                                <i class="bi bi-google"></i>
+                                            </button>
+                                            <button class="btn btn-success rounded-circle">
+                                                <i class="bi bi-facebook"></i>
+                                            </button>
+                                            <button class="btn btn-success rounded-circle">
+                                                <i class="bi bi-instagram"></i>
+                                            </button>
+                                            <button class="btn btn-success rounded-circle">
+                                                <i class="bi bi-three-dots"></i>
+                                            </button>
+                                        </div>
+
+                                        <!-- Switch back to Register -->
+                                        <p class="text-center mt-3 small">
+                                            Don't have an account?
+                                            <a href="#" class="text-success text-decoration-none"
+                                                data-bs-dismiss="modal" data-bs-toggle="modal"
+                                                data-bs-target="#registerModal">
+                                                Sign up now
+                                            </a>
+                                        </p>
+                                    </div>
+
+                                    <!-- RIGHT : IMAGE -->
+                                    <div class="col-md-7 position-relative d-none d-md-block">
+                                        <img src="../Images/descriptionimg.png"
+                                            class="img-fluid h-100 w-100 object-fit-cover">
+
+                                        <!-- Overlay Text -->
+                                        <div id="loginOverlay"
+                                            class="position-absolute top-50 start-50 translate-middle text-white text-center opacity-100">
+                                            <h2 id="loginOverlayText" class="fw-bold">
+                                                Book Your Stay <br> in Kodaikanal
+                                            </h2>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Close Button -->
+                            <button type="button" class="btn-close position-absolute top-0 end-0 m-3"
+                                data-bs-dismiss="modal"></button>
+
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </nav>
+
+    <!-- BANNER SECTION -->
+    <section class="banner d-flex align-items-center text-white mt-3"
+        style="background: url('../Images/Home banner img.png') center/cover no-repeat; height: 50vh;">
+
+        <div class="container">
+            <div class="row">
+                <!-- LEFT SIDE TEXT (FULL WIDTH IN MOBILE, HALF IN LARGE SCREEN) -->
+                <div class="col-12 col-md-10 col-lg-8">
+
+                    <h1 class="fw-bold display-4">Explore the Kodaikanal</h1>
+                    <h2 class="fw-semibold mt-3">Destination Your Way</h2>
+
+                    <p class="mt-4 fs-6 fw-bold">
+                        Find unforgettable trips, adventures, and escapes around the city.
+                    </p>
+
+                    <!-- BUTTONS AS ANCHOR TAGS -->
+                    <div class="d-flex flex-wrap gap-2 mt-3">
+                        <a href="packages.html" class="btn btn-success btn-lg fw-bold">
+                            Plan Your Trip
+                        </a>
+
+                        <a href="contactus.html" class="btn btn-outline-light btn-lg">
+                            Enquiry →
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="why-choose-us py-5">
+        <div class="container">
+
+            <!-- Title -->
+            <h2 class="text-center fw-bold mb-5" style="color: #2cb34f;">
+                Why Choose Us!
+            </h2>
+
+            <div class="row g-4 justify-content-center">
+
+                <!-- CARD 1 -->
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <div class="card p-4 text-center shadow choose-card">
+                        <img src="../Images/Chooseimg1.png" class="img-fluid mb-3 rounded-circle" width="120"
+                            alt="Choose Image">
+                        <p class="fw-bold text-white">“Trusted by 1Million travellers”</p>
+                    </div>
+                </div>
+
+                <!-- CARD 2 -->
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <div class="card p-4 text-center shadow choose-card">
+                        <img src="../Images/Chooseimg2.png" class="img-fluid mb-3 rounded-circle" width="120"
+                            alt="Choose Image">
+                        <p class="fw-bold text-white">“Best Price Guarantee”</p>
+                    </div>
+                </div>
+
+                <!-- CARD 3 -->
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <div class="card p-4 text-center shadow choose-card">
+                        <img src="../Images/Chooseimg3.png" class="img-fluid mb-3 rounded-circle" width="120"
+                            alt="Choose Image">
+                        <p class="fw-bold text-white">“Certified Travel Experts”</p>
+                    </div>
+                </div>
+
+                <!-- CARD 4 -->
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <div class="card p-4 text-center shadow choose-card">
+                        <img src="../Images/Chooseimg4.png" class="img-fluid mb-3 rounded-circle" width="120"
+                            alt="Choose Image">
+                        <p class="fw-bold text-white">“24/7 Customer Support”</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="about-section d-flex align-items-center text-white py-5 mb-5"
+        style="background: url('../Images/Aboutusimg.png') center/cover no-repeat; position: relative;">
+
+        <!-- Dark Overlay for readability -->
+        <div class="overlay"></div>
+
+        <div class="container position-relative">
+            <div class="row">
+                <div class="col-12 col-md-7">
+
+                    <!-- Section Title -->
+                    <h3 class="text-center text-md-start mb-4 about-title">
+                        <span></span> ABOUT US <span></span>
+                    </h3>
+
+                    <!-- Content -->
+                    <p class="fs-5">
+                        Welcome to <b>[Kodaikanal Cottages]</b>, your trusted platform for discovering the
+                        best cottages, rooms, and travel services in Kodaikanal. We are dedicated to
+                        making your stay smooth, affordable, and memorable — with the support of our
+                        verified partners (brokers) who guide you every step of the way.
+                    </p>
+
+                    <p class="fs-5 mt-4">
+                        At the heart of our service is our strong community of partners who make every
+                        guest feel welcomed and well-guided. Their local knowledge, prompt assistance,
+                        and commitment to quality help transform every stay into a beautiful hill-station
+                        experience.
+                    </p>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="container p-5 rounded shadow-sm mb-5">
+
+        <h2 class="text-center fw-bold text-success mb-5">
+            Popular Places In Kodaikanal
+        </h2>
+
+        <!-- Scroll Area -->
+        <div class="scroll-area">
+            <div class="row flex-nowrap g-4">
+
+                <div class="col-10 col-sm-6 col-md-3">
+                    <div class="card text-center shadow rounded-4 p-3">
+                        <a href="accomodation.html" class="text-decoration-none">
+                            <img src="../Images/Placeimg1.png" class="rounded-circle mx-auto mb-3" width="120"
+                                height="120">
+                        </a>
+                        <h5 class="fw-semibold">Kodaikanal Lake</h5>
+                    </div>
+                </div>
+
+                <div class="col-10 col-sm-6 col-md-3">
+                    <div class="card text-center shadow rounded-4 p-3">
+                        <img src="../Images/Placeimg2.png" class="rounded-circle mx-auto mb-3" width="120" height="120">
+                        <h5 class="fw-semibold">Coaker's Walk</h5>
+                    </div>
+                </div>
+
+                <div class="col-10 col-sm-6 col-md-3">
+                    <div class="card text-center shadow rounded-4 p-3">
+                        <img src="../Images/Placeimg3.png" class="rounded-circle mx-auto mb-3" width="120" height="120">
+                        <h5 class="fw-semibold">Bryant Park</h5>
+                    </div>
+                </div>
+
+                <div class="col-10 col-sm-6 col-md-3">
+                    <div class="card text-center shadow rounded-4 p-3">
+                        <img src="../Images/Placeimg4.png" class="rounded-circle mx-auto mb-3" width="120" height="120">
+                        <h5 class="fw-semibold">Pillar Rocks</h5>
+                    </div>
+                </div>
+
+                <div class="col-10 col-sm-6 col-md-3">
+                    <div class="card text-center shadow rounded-4 p-3">
+                        <img src="../Images/Placeimg5.png" class="rounded-circle mx-auto mb-3" width="120" height="120">
+                        <h5 class="fw-semibold">Guna Caves</h5>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container mt-3 px-4 rounded shadow-sm mb-5">
+        <h2 class="text-center fw-bold text-success mb-4">Exclusive Packages</h2>
+
+        <div class="scroll-container">
+            <div class="row flex-nowrap g-4">
+
+                <!-- CARD -->
+                <div class="col-10 col-sm-6 col-md-4">
+                    <div class="card shadow rounded-4">
+                        <img src="../Images/Cottageimg1.png" class="card-img-top">
+                        <div class="card-body d-flex flex-column">
+                            <h4 class="fw-bold">Standard Cottage</h4>
+                            <span class="badge bg-success-subtle text-dark w-50">₹2,499 / Night</span>
+                            <small>Double bed witn basic amenities</small>
+                            <small class="text-success">View details<span>-></span></small>
+                            <button
+                                class="btn btn-success w-50 mt-3 rounded-pill d-flex align-items-center justify-content-center">
+                                Book now
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Repeat cards (2–5) -->
+                <div class="col-10 col-sm-6 col-md-4">
+                    <div class="card shadow rounded-4">
+                        <img src="../Images/Cottageimg2.png" class="card-img-top">
+                        <div class="card-body d-flex flex-column">
+                            <h4 class="fw-bold">Deluxe Lake View</h4>
+                            <span class="badge bg-success-subtle text-dark w-50">₹3,999 / Night</span>
+                            <small>Private balcony with scenic view</small>
+                            <small class="text-success">View details<span>-></span></small>
+                            <button
+                                class="btn btn-success w-50 mt-3 rounded-pill d-flex align-items-center justify-content-center">
+                                Book now
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-10 col-sm-6 col-md-4">
+                    <div class="card shadow rounded-4">
+                        <img src="../Images/Cottageimg3.png" class="card-img-top">
+                        <div class="card-body d-flex flex-column">
+                            <h4 class="fw-bold">Hilltop Cottage</h4>
+                            <span class="badge bg-success-subtle text-dark w-50">₹5,499 / Night</span>
+                            <small>Premium cottage with panoramic valley view</small>
+                            <small class="text-success">View details<span>-></span></small>
+                            <button
+                                class="btn btn-success w-50 mt-3 rounded-pill d-flex align-items-center justify-content-center">
+                                Book now
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-10 col-sm-6 col-md-4">
+                    <div class="card shadow rounded-4">
+                        <img src="../Images/Cottageimg4.png" class="card-img-top">
+                        <div class="card-body d-flex flex-column">
+                            <h4 class="fw-bold">Family Group Stay Package</h4>
+                            <span class="badge bg-success-subtle text-dark w-50">₹7,999 / Night(4-6 people)</span>
+                            <small>Multiple bedrooms</small>
+                            <small class="text-success">View details<span>-></span></small>
+                            <button
+                                class="btn btn-success w-50 mt-3 rounded-pill d-flex align-items-center justify-content-center">
+                                Book now
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-10 col-sm-6 col-md-4">
+                    <div class="card shadow rounded-4">
+                        <img src="../Images/Cottageimg5.png" class="card-img-top">
+                        <div class="card-body d-flex flex-column">
+                            <h4 class="fw-bold">HoneyMoon Special Package</h4>
+                            <span class="badge bg-success-subtle text-dark w-50">₹6,999 / Night</span>
+                            <small>Candlelight dinner arrangements</small>
+                            <small class="text-success">View details<span>-></span></small>
+                            <button
+                                class="btn btn-success w-50 mt-3 rounded-pill d-flex align-items-center justify-content-center">
+                                Book now
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container p-5">
+        <h2 class="text-center fw-bold mb-5 text-success mt-3">What Say Our Clients</h2>
+        <!-- RIGHT TO LEFT -->
+        <div class="overflow-hidden mb-4">
+            <div class="d-flex gap-4 animate-left">
+                <!-- CARD -->
+                <div class="testimonial-card card p-5 shadow-sm rounded-top-4 bg-success">
+                    <div class="d-flex flex-column align-items-center justify-content-center text-center text-white">
+                        <img src="../Images/Testimonialimg1.png" class="rounded-circle mb-2" width="80">
+                        <h4 class="fw-bold mb-1">Andreya</h4>
+                        <div class="text-warning mb-3 fs-4">
+                            ★★★★★
+                        </div>
+                    </div>
+
+                    <div class="text-start text-white mt-auto">
+                        <h4 class="fw-semibold">Trusted Partner</h4>
+                        <p class="mb-1 fs-5">(10/10) Reviews</p>
+                        <small class="text-white">Honest pricing and smooth coordination from enquiry to
+                            checkout</small>
+                    </div>
+                </div>
+
+                <!-- CARD -->
+                <div class="testimonial-card card p-5 shadow-sm rounded-top-4 bg-success">
+                    <div class="d-flex flex-column align-items-center justify-content-center text-center text-white">
+                        <img src="../Images/Testimonialimg2.png" class="rounded-circle mb-2" width="80">
+                        <h4 class="fw-bold mb-1">Sathish Kumar</h4>
+                        <div class="text-warning mb-3 fs-4">
+                            ★★★★★
+                        </div>
+                    </div>
+
+                    <div class="text-start text-white mt-auto">
+                        <h4 class="fw-semibold">Smooth Booking</h4>
+                        <p class="mb-1 fs-5">(10/10) Reviews</p>
+                        <small class="text-white">"Smooth booking experience.The partner handled everything quickly and
+                            the cottage was exactly as shown."</small>
+                    </div>
+                </div>
+
+                <!-- CARD -->
+                <div class="testimonial-card card p-5 shadow-sm rounded-top-4 bg-success">
+                    <div class="d-flex flex-column align-items-center justify-content-center text-center text-white">
+                        <img src="../Images/Testimonialimg3.png" class="rounded-circle mb-2" width="80" height="75">
+                        <h4 class="fw-bold mb-1">Liyanas</h4>
+                        <div class="text-warning mb-3 fs-4">
+                            ★★★★★
+                        </div>
+                    </div>
+
+                    <div class="text-start text-white mt-auto">
+                        <h4 class="fw-semibold">Great Support</h4>
+                        <p class="mb-1 fs-5">(10/10) Reviews</p>
+                        <small class="text-white">Great service! Partner shared all details clearly and arranged cab and
+                            campfire perfectly.</small>
+                    </div>
+                </div>
+
+                <!-- DUPLICATE CARDS FOR LOOP -->
+                <div class="testimonial-card card p-5 shadow-sm rounded-top-4 bg-success">
+                    <div class="d-flex flex-column align-items-center justify-content-center text-center text-white">
+                        <img src="../Images/Testimonialimg1.png" class="rounded-circle mb-2" width="80">
+                        <h4 class="fw-bold mb-1">Andreya</h4>
+                        <div class="text-warning mb-3 fs-4">
+                            ★★★★★
+                        </div>
+                    </div>
+
+                    <div class="text-start text-white mt-auto">
+                        <h4 class="fw-semibold">Trusted Partner</h4>
+                        <p class="mb-1 fs-5">(10/10) Reviews</p>
+                        <small class="text-white">Honest pricing and smooth coordination from enquiry to
+                            checkout</small>
+                    </div>
+                </div>
+                <div class="testimonial-card card p-5 shadow-sm rounded-top-4 bg-success">
+                    <div class="d-flex flex-column align-items-center justify-content-center text-center text-white">
+                        <img src="../Images/Testimonialimg2.png" class="rounded-circle mb-2" width="80">
+                        <h4 class="fw-bold mb-1">Sathish Kumar</h4>
+                        <div class="text-warning mb-3 fs-4">
+                            ★★★★★
+                        </div>
+                    </div>
+
+                    <div class="text-start text-white mt-auto">
+                        <h4 class="fw-semibold">Smooth Booking</h4>
+                        <p class="mb-1 fs-5">(10/10) Reviews</p>
+                        <small class="text-white">"Smooth booking experience.The partner handled everything quickly and
+                            the cottage was exactly as shown."</small>
+                    </div>
+                </div>
+                <div class="testimonial-card card p-5 shadow-sm rounded-top-4 bg-success">
+                    <div class="d-flex flex-column align-items-center justify-content-center text-center text-white">
+                        <img src="../Images/Testimonialimg3.png" class="rounded-circle mb-2" width="80" height="75">
+                        <h4 class="fw-bold mb-1">Liyanas</h4>
+                        <div class="text-warning mb-3 fs-4">
+                            ★★★★★
+                        </div>
+                    </div>
+
+                    <div class="text-start text-white mt-auto">
+                        <h4 class="fw-semibold">Great Support</h4>
+                        <p class="mb-1 fs-5">(10/10) Reviews</p>
+                        <small class="text-white">Great service! Partner shared all details clearly and arranged cab and
+                            campfire perfectly.</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container mt-5 mb-5 text-center">
+        <h3 class="fw-bold text-success">FAQ</h3>
+    </div>
+    <div class="container mt-4 mb-5">
+        <div class="accordion" id="accordionExample">
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                        <h5 class="fw-bold">Q1. How do I book a cottage through your platform?</h5>
+                    </button>
+                </h2>
+                <div id="collapseOne" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                    <div class="accordion-body bg-success text-white">
+                        <p class="mb-0 fw-semibold">After you select a cottage, you will see the contact details of the
+                            assigned agent at the bottom of the page.</p>
+                        <p class="mb-0 fw-semibold">You can call the agent directly for availability, pricing, photos,
+                            and confirmation. The agent will guide you through the entire booking process.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                        <h5 class="fw-bold">Q2. Are the Cottages verified and safe?</h5>
+                    </button>
+                </h2>
+                <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                    <div class="accordion-body bg-success text-white">
+                        <p class="fw-semibold">Yes, All cottages listed on our platform are verified by our team and
+                            trusted agents to ensure safety,
+                            cleanliness, and quality standards. Only genuine and relibale properties are included.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                        <h5 class="fw-bold">Q3. What services can I add along with my stay?</h5>
+                    </button>
+                </h2>
+                <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                    <div class="accordion-body bg-success text-white">
+                        <p class="fw-semibold">You can request cab sightseeing, car or bike rentals, campfire and BBQ,
+                            honeymoon decoration, food
+                            delivery, pick-up/drop services, and more. Your agent will arrange everything based on your
+                            needs.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+                        <h5 class="fw-bold">Q4. Do I need to pay any additional agent charges?</h5>
+                    </button>
+                </h2>
+                <div id="collapseFour" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                    <div class="accordion-body bg-success text-white">
+                        <p class="fw-semibold">No. Guests do not pay any extra agents charges. The pricing shared with
+                            you is final, and there are no hidden fees or additional costs.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-success-subtle pt-5 pb-3">
+        <div class="container">
+            <div class="row gy-3">
+
+                <!-- LOGO -->
+                <div class="col-12 col-md-2 text-center text-md-start">
+                    <img src="../Images/Navbrand logo.png" alt="Kodaikanal" width="100" class="rounded-circle shadow">
+                </div>
+
+                <!-- ABOUT US -->
+                <div class="col-6 col-md-2">
+                    <h5 class="fw-bold mb-3">About Us</h5>
+                    <ul class="list-unstyled">
+                        <li>Who We Are</li>
+                        <li>Our Mission</li>
+                        <li>How It Works</li>
+                        <li>Success</li>
+                        <li>Vacations</li>
+                    </ul>
+                </div>
+
+                <!-- QUICK LINKS -->
+                <div class="col-6 col-md-2">
+                    <h5 class="fw-bold mb-3">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li>Browse</li>
+                        <li>Packages</li>
+                        <li>Transport</li>
+                        <li>Accommodation</li>
+                        <li>Help</li>
+                    </ul>
+                </div>
+
+                <!-- EXPLORE -->
+                <div class="col-6 col-md-2">
+                    <h5 class="fw-bold mb-3">Explore</h5>
+                    <ul class="list-unstyled">
+                        <li>Kodaikanal</li>
+                        <li>Caves</li>
+                        <li>Boatings</li>
+                        <li>Family</li>
+                        <li>Cottages</li>
+                    </ul>
+                </div>
+
+                <!-- CONTACT -->
+                <div class="col-6 col-md-4">
+                    <h5 class="fw-bold mb-3">Contact & Social</h5>
+                    <p class="mb-1">123 Saik Street, Kodaikanal, TN</p>
+                    <p class="mb-1">+91-7867980-688</p>
+                    <p class="mb-0">Kodai@Kodaicottages.com</p>
+                </div>
+
+            </div>
+
+            <!-- BOTTOM -->
+            <div class="border-top mt-2 pt-3">
+                <div class="row align-items-center text-center text-md-start">
+
+                    <!-- COPYRIGHT -->
+                    <div class="col-12 col-md-6 mb-2 mb-md-0">
+                        <p class="mb-1 small">
+                            © 2025 Kodaikanal Vacation. All rights reserved.
+                        </p>
+
+                        <p class="small mb-0">
+                            <a href="#" class="text-decoration-none text-dark fw-semibold">Terms & Conditions</a> |
+                            <a href="#" class="text-decoration-none text-dark fw-semibold">Privacy Policy</a>
+                        </p>
+                    </div>
+
+                    <!-- SOCIAL ICONS (RIGHT END) -->
+                    <div class="col-12 col-md-6 d-flex justify-content-center justify-content-md-end">
+
+                        <div class="d-flex flex-column align-items-start">
+                            <h5 class="mb-2 text-start">Follow us:</h5>
+
+                            <div class="d-flex gap-3">
+                                <img src="../Images/whatsappimg.png" class="rounded-circle" width="40" alt="WhatsApp">
+                                <img src="../Images/fbimg.png" class="rounded-circle" width="40" alt="Facebook">
+                                <img src="../Images/instaimg.png" class="rounded-circle" width="40" alt="Instagram">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <script src="../script/register.js"></script>
+</body>
+
+</html>
