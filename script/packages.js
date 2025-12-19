@@ -82,7 +82,7 @@ function hidePopover() {
 
 // Fetch the cottages 
 
-fetch('../script/packages.json')
+fetch('./script/packages.json')
   .then(res => {
     if (!res.ok) throw new Error('JSON file not found');
     return res.json();
